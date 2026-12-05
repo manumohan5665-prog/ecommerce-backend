@@ -182,6 +182,7 @@ const exportRecommendationDatasetCSV = async (req, res) => {
         if (!item.product) return;
 
         rows.push({
+          orderId: order._id.toString(),
           customerId: order.user.toString(),
           productId: item.product._id.toString(),
           productName: item.product.name,
@@ -195,6 +196,7 @@ const exportRecommendationDatasetCSV = async (req, res) => {
     });
 
     const headers = [
+      "orderId",
       "customerId",
       "productId",
       "productName",

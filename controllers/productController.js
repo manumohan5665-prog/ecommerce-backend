@@ -50,7 +50,6 @@ const createProduct = async (req, res) => {
 
 
 // Get All Products Controller
-
 const getAllProducts = async (req, res) => {
     try {
         // 1. Get query parameters
@@ -131,7 +130,6 @@ const getAllProducts = async (req, res) => {
         });
     }
 };
-
 
 
 const mongoose = require("mongoose");
